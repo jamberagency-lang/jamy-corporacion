@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JAMY Corporación · Construcción y minería en Ayacucho</title>
+<meta name="description" content="JAMY Corporación S.A.C.: obras civiles, viviendas, oficinas, acabados y abastecimiento de materiales, herramientas y maquinaria para minería en Sancos, Lucanas, Ayacucho.">
+<meta name="theme-color" content="#0D0F0E">
+<meta property="og:title" content="JAMY Corporación · Construimos con solidez el futuro del Perú">
+<meta property="og:description" content="Obras civiles, viviendas, oficinas y abastecimiento para minería desde Ayacucho.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero-losa-arco.jpg">
+<link rel="icon" type="image/png" href="images/logo-negro.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0D0F0E}
+html{scroll-behavior:smooth}
+a{color:#69AD00}a:hover{color:#FFFFFF}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:clamp(16px,4vw,40px);box-sizing:border-box}
+.sec{padding-block:clamp(64px,8vw,104px)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{color:#1E2220;text-decoration:none;font-weight:600;font-size:15px;transition:color .2s}
+.nav-links a:hover{color:#4A7A00}
+.nav-toggle{display:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;font-family:'Inter Tight',system-ui,sans-serif;font-weight:800;font-size:16px;letter-spacing:.02em;text-decoration:none;transition:transform .25s,background .25s,color .25s,box-shadow .25s;box-sizing:border-box}
+.btn:hover{transform:translateY(-3px)}
+.btn-green{background:#69AD00;color:#0D0F0E}
+.btn-green:hover{background:#7CC70A;color:#0D0F0E;box-shadow:0 12px 28px rgba(105,173,0,.35)}
+.btn-line{border:2px solid #FFFFFF;color:#FFFFFF}
+.btn-line:hover{background:#FFFFFF;color:#0D0F0E}
+.btn-dark{background:#0D0F0E;color:#FFFFFF}
+.btn-dark:hover{background:#1E2321;color:#FFFFFF}
+.btn-line-dark{border:2px solid #0D0F0E;color:#0D0F0E}
+.btn-line-dark:hover{background:#0D0F0E;color:#FFFFFF}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
+.hero-media{position:relative;height:500px}
+.hero-title{font-size:clamp(40px,5.4vw,70px)}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.about-media{height:520px}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:16px}
+.g-big{grid-column:span 2;grid-row:span 2}
+.g-wide{grid-column:span 2}
+.shot{position:relative;overflow:hidden;margin:0;background:#1A1E1C}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.shot:hover img{transform:scale(1.07)}
+.shot figcaption{position:absolute;left:0;bottom:0;background:#0D0F0E;color:#FFFFFF;padding:10px 16px;font-family:'Inter Tight',system-ui,sans-serif;font-weight:800;font-size:15px;transition:background .3s,color .3s}
+.shot:hover figcaption{background:#69AD00;color:#0D0F0E}
+.card{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.card:hover{transform:translateY(-8px);border-color:#69AD00 !important;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.card .ico{transition:background .35s,color .35s}
+.card:hover .ico{background:#69AD00;color:#0D0F0E}
+.wa{position:fixed;right:20px;bottom:20px;z-index:50;width:60px;height:60px;border-radius:50%;background:#69AD00;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.4);animation:pulse 2.4s ease-out infinite}
+.wa:hover{background:#7CC70A}
+.marquee-track{display:flex;width:max-content;animation:marquee 32s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.fx-up{animation:fxUp .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.2s}.d3{animation-delay:.32s}.d4{animation-delay:.44s}.d5{animation-delay:.56s}
+.kb{animation:kenburns 14s ease-out both}
+.floaty{animation:floaty 5s ease-in-out infinite alternate}
+.floaty2{animation:floaty 6.5s ease-in-out infinite alternate-reverse}
+@keyframes fxUp{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes kenburns{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-16px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(105,173,0,.55),0 10px 28px rgba(0,0,0,.4)}70%{box-shadow:0 0 0 18px rgba(105,173,0,0),0 10px 28px rgba(0,0,0,.4)}100%{box-shadow:0 0 0 0 rgba(105,173,0,0),0 10px 28px rgba(0,0,0,.4)}}
+@supports (animation-timeline: view()){
+  .reveal{animation:fxUp linear both;animation-timeline:view();animation-range:entry 0% entry 45%}
+}
+@media (max-width:960px){
+  .nav-links{display:none}
+  .nav-toggle{display:inline-flex}
+  .hero-grid,.about-grid{grid-template-columns:1fr;gap:36px}
+  .hero-media{height:320px}
+  .about-media{height:340px}
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:180px}
+  .g-big{grid-row:span 1}
+}
+@media (max-width:560px){
+  .gallery{grid-template-columns:1fr;grid-auto-rows:220px}
+  .g-big,.g-wide{grid-column:span 1}
+  .btn{width:100%}
+  .hide-sm{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<style>
+[hidden]{display:none !important}
+@media (min-width:961px){#mobile-menu{display:none !important}}
+</style>
+</head>
+<body>
+<div style="width: 100%; min-width: 0; background: #0D0F0E; color: #FFFFFF; font-family: 'Inter', system-ui, sans-serif; font-size: 17px; line-height: 1.6; overflow-x: hidden;">
+
+  <header style="position: sticky; top: 0; z-index: 40; background: rgba(255, 255, 255, 0.97); backdrop-filter: blur(10px); border-bottom: 1px solid #E3E8E4; box-shadow: 0 4px 18px rgba(13, 15, 14, 0.08);">
+    <div class="wrap" style="height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px;">
+      <a href="#inicio" aria-label="JAMY Corporación, ir al inicio" style="display: flex; align-items: center;">
+        <img src="images/logo-negro.png" alt="JAMY Corporación" style="width: 150px; height: auto; display: block;">
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#nosotros">Nosotros</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn-green" href="#contacto" style="min-height: 44px; padding: 0 20px; font-size: 15px;">Cotizar obra</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" style="width: 48px; height: 48px; align-items: center; justify-content: center; background: #F3F5F2; border: 1px solid #D5DBD6; color: #0D0F0E; cursor: pointer;">
+        <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16"></path><path d="M4 12h16"></path><path d="M4 17h16"></path></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" hidden>
+      <nav aria-label="Menú móvil" style="border-top: 1px solid #E3E8E4; background: #FFFFFF;">
+        <div class="wrap" style="display: flex; flex-direction: column; padding-block: 12px 20px;">
+          <a href="#nosotros" data-close-menu style="color: #0D0F0E; text-decoration: none; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #E3E8E4;">Nosotros</a>
+          <a href="#servicios" data-close-menu style="color: #0D0F0E; text-decoration: none; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #E3E8E4;">Servicios</a>
+          <a href="#proyectos" data-close-menu style="color: #0D0F0E; text-decoration: none; font-weight: 700; padding: 14px 0; border-bottom: 1px solid #E3E8E4;">Proyectos</a>
+          <a href="#contacto" data-close-menu style="color: #0D0F0E; text-decoration: none; font-weight: 700; padding: 14px 0;">Contacto</a>
+          <a class="btn btn-green" href="#contacto" data-close-menu style="margin-top: 10px;">Cotizar obra</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio" style="position: relative; overflow: hidden; padding-block: clamp(40px, 5vw, 64px);">
+    <div aria-hidden="true" class="floaty hide-sm" style="position: absolute; top: 60px; right: -60px; width: 220px; height: 220px; border: 2px solid #2A3A14; transform-origin: center;"></div>
+    <div aria-hidden="true" class="floaty2 hide-sm" style="position: absolute; bottom: 40px; left: -40px; width: 120px; height: 120px; background: #16200A;"></div>
+    <div class="wrap hero-grid" style="position: relative;">
+      <div style="display: flex; flex-direction: column; gap: 22px;">
+        <span class="fx-up d1" style="display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: 0.22em; color: #69AD00;"><span aria-hidden="true" style="width: 28px; height: 3px; background: #69AD00;"></span>MINERÍA · CONSTRUCCIÓN · FERRETERÍA</span>
+        <h1 class="fx-up d2 hero-title" style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; line-height: 1.02; letter-spacing: -0.03em; text-wrap: balance;">Construimos con solidez <span style="color: #69AD00;">el futuro del Perú</span></h1>
+        <p class="fx-up d3" style="margin: 0; max-width: 520px; font-size: 18px; color: #C9D0CB; text-wrap: pretty;">Obras civiles, viviendas, oficinas y abastecimiento de materiales y maquinaria para minería, desde Ayacucho para todo el sur del país.</p>
+        <div class="fx-up d4" style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 6px;">
+          <a class="btn btn-green" href="#contacto">Solicitar cotización</a>
+          <a class="btn btn-line" href="#proyectos">Ver proyectos</a>
+        </div>
+        <div class="fx-up d5" style="display: flex; flex-wrap: wrap; gap: 28px; margin-top: 10px; padding-top: 20px; border-top: 1px solid #1F2422;">
+          <div style="display: flex; flex-direction: column;"><span style="font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 17px;">Sancos, Ayacucho</span><span style="font-size: 13px; color: #9AA39D;">Sede principal</span></div>
+          <div style="display: flex; flex-direction: column;"><span style="font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 17px;">RUC 20613305743</span><span style="font-size: 13px; color: #9AA39D;">Empresa formal S.A.C.</span></div>
+        </div>
+      </div>
+      <div class="fx-up d3 hero-media">
+        <div style="position: absolute; inset: 0; overflow: hidden; clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);">
+          <img class="kb" src="images/hero-losa-arco.jpg" alt="Losa deportiva con cobertura metálica en arco y césped sintético" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+        </div>
+        <div aria-hidden="true" style="position: absolute; left: 4%; top: 0; width: 10px; height: 100%; background: #69AD00; transform: skewX(-8deg); transform-origin: bottom;"></div>
+        <div class="floaty" style="position: absolute; left: 0; bottom: 28px; background: #69AD00; color: #0D0F0E; padding: 14px 20px; display: flex; flex-direction: column; box-shadow: 0 14px 30px rgba(0,0,0,.35);">
+          <span style="font-size: 11px; font-weight: 700; letter-spacing: 0.2em;">OBRA REALIZADA</span>
+          <span style="font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; font-size: 18px;">Losa deportiva techada</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-label="Nuestros servicios" style="background: #69AD00; color: #0D0F0E; overflow: hidden; padding-block: 18px;">
+    <div class="marquee-track" style="font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; font-size: 22px; letter-spacing: 0.04em; white-space: nowrap;">
+      <span style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px;">OBRAS CIVILES <span aria-hidden="true" style="width: 10px; height: 10px; background: #0D0F0E;"></span> VIVIENDAS <span aria-hidden="true" style="width: 10px; height: 10px; background: #0D0F0E;"></span> OFICINAS <span aria-hidden="true" style="width: 10px; height: 10px; background: #0D0F0E;"></span> ACABADOS <span aria-hidden="true" style="width: 10px; height: 10px; background: #0D0F0E;"></span> ESTRUCTURAS METÁLICAS <span aria-hidden="true" style="width: 10px; height: 10px; background: #0D0F0E;"></span> MATERIALES <span aria-hidden="true" style="width: 10px; height: 10px; background: #0D0F0E;"></span> MAQUINARIA MINERA <span aria-hidden="true" style="width: 10px; height: 10px; background: #0D0F0E;"></span></span>
+      <span aria-hidden="true" style="display: inline-flex; align-items: center; gap: 28px; padding-right: 28px;">OBRAS CIVILES <span style="width: 10px; height: 10px; background: #0D0F0E;"></span> VIVIENDAS <span style="width: 10px; height: 10px; background: #0D0F0E;"></span> OFICINAS <span style="width: 10px; height: 10px; background: #0D0F0E;"></span> ACABADOS <span style="width: 10px; height: 10px; background: #0D0F0E;"></span> ESTRUCTURAS METÁLICAS <span style="width: 10px; height: 10px; background: #0D0F0E;"></span> MATERIALES <span style="width: 10px; height: 10px; background: #0D0F0E;"></span> MAQUINARIA MINERA <span style="width: 10px; height: 10px; background: #0D0F0E;"></span></span>
+    </div>
+  </div>
+
+  <section id="nosotros" class="sec" style="background: #F3F5F2; color: #0D0F0E; scroll-margin-top: 76px;">
+    <div class="wrap about-grid">
+      <div class="reveal about-media" style="position: relative;">
+        <img loading="lazy" decoding="async" src="images/graderias.jpg" alt="Trabajador pintando las graderías de una losa deportiva" style="width: 100%; height: 100%; object-fit: cover; object-position: 85% center; display: block; clip-path: polygon(0 0, 100% 0, 100% 88%, 86% 100%, 0 100%);">
+        <div aria-hidden="true" style="position: absolute; top: -16px; left: -16px; width: 120px; height: 120px; border-top: 6px solid #69AD00; border-left: 6px solid #69AD00;"></div>
+      </div>
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 20px;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.22em; color: #4A7A00;">QUIÉNES SOMOS</span>
+        <h2 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.05; letter-spacing: -0.025em; text-wrap: balance;">Soluciones integrales en construcción y minería</h2>
+        <p style="margin: 0; color: #2B302D; text-wrap: pretty;"><strong>JAMY Corporación S.A.C.</strong> es una empresa peruana con sede en el Centro Poblado San Luis Alta, Sancos – Lucanas – Ayacucho. Ejecutamos obras civiles, viviendas y oficinas, y abastecemos materiales, herramientas y maquinaria para minería, con capacidad técnica, responsabilidad y cumplimiento.</p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 14px;">
+          <div style="background: #0D0F0E; color: #FFFFFF; padding: 22px;">
+            <h3 style="margin: 0 0 6px; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 21px;">Misión</h3>
+            <p style="margin: 0; font-size: 15px; color: #D3D9D5;">Construir y abastecer con calidad, cumpliendo plazos y estándares de seguridad.</p>
+          </div>
+          <div style="background: #69AD00; color: #0D0F0E; padding: 22px;">
+            <h3 style="margin: 0 0 6px; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 21px;">Visión</h3>
+            <p style="margin: 0; font-size: 15px;">Ser la empresa de referencia en construcción y minería del sur del Perú.</p>
+          </div>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <span style="border: 1.5px solid #0D0F0E; padding: 6px 14px; font-size: 14px; font-weight: 700;">Seguridad</span>
+          <span style="border: 1.5px solid #0D0F0E; padding: 6px 14px; font-size: 14px; font-weight: 700;">Calidad</span>
+          <span style="border: 1.5px solid #0D0F0E; padding: 6px 14px; font-size: 14px; font-weight: 700;">Cumplimiento</span>
+          <span style="border: 1.5px solid #0D0F0E; padding: 6px 14px; font-size: 14px; font-weight: 700;">Compromiso</span>
+          <span style="border: 1.5px solid #0D0F0E; padding: 6px 14px; font-size: 14px; font-weight: 700;">Normas RNE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="sec" style="background: #0D0F0E; scroll-margin-top: 76px; position: relative; overflow: hidden;">
+    <div aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 420px; height: 420px; background: #69AD00; opacity: 0.07; clip-path: polygon(100% 0, 100% 100%, 0 0);"></div>
+    <div class="wrap" style="position: relative; display: flex; flex-direction: column; gap: 44px;">
+      <div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;">
+        <div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px;">
+          <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.22em; color: #69AD00;">NUESTROS SERVICIOS</span>
+          <h2 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.05; letter-spacing: -0.025em;">Todo lo que tu obra necesita, en un solo equipo</h2>
+        </div>
+        <a class="btn btn-line" href="#contacto">Cotizar ahora</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(330px, 100%), 1fr)); gap: 18px;">
+        <article class="card reveal" style="background: #151917; border: 1px solid #252B28; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+          <div class="ico" style="width: 52px; height: 52px; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 18h20"></path><path d="M4 18v-6a8 8 0 0 1 16 0v6"></path><path d="M8 18v-4"></path><path d="M12 18v-6"></path><path d="M16 18v-4"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 22px;">Obras civiles y estructurales</h3>
+          <p style="margin: 0; font-size: 16px; color: #B9C2BC;">Diseño y ejecución de obras de ingeniería civil, losas, coberturas y estructuras metálicas.</p>
+        </article>
+        <article class="card reveal" style="background: #151917; border: 1px solid #252B28; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+          <div class="ico" style="width: 52px; height: 52px; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18"></rect><path d="M9 7h2"></path><path d="M13 7h2"></path><path d="M9 11h2"></path><path d="M13 11h2"></path><path d="M10 21v-4h4v4"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 22px;">Viviendas y oficinas</h3>
+          <p style="margin: 0; font-size: 16px; color: #B9C2BC;">Construcción de viviendas unifamiliares, multifamiliares y espacios corporativos.</p>
+        </article>
+        <article class="card reveal" style="background: #151917; border: 1px solid #252B28; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+          <div class="ico" style="width: 52px; height: 52px; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="6" rx="1"></rect><path d="M18 6h3v5h-9v3"></path><rect x="10" y="14" width="4" height="7"></rect></svg></div>
+          <h3 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 22px;">Remodelaciones y acabados</h3>
+          <p style="margin: 0; font-size: 16px; color: #B9C2BC;">Ampliaciones integrales, terminación y acabado de edificaciones.</p>
+        </article>
+        <article class="card reveal" style="background: #151917; border: 1px solid #252B28; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+          <div class="ico" style="width: 52px; height: 52px; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 22px;">Instalaciones eléctricas y sanitarias</h3>
+          <p style="margin: 0; font-size: 16px; color: #B9C2BC;">Instalaciones seguras y funcionales para viviendas, oficinas y obras.</p>
+        </article>
+        <article class="card reveal" style="background: #151917; border: 1px solid #252B28; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+          <div class="ico" style="width: 52px; height: 52px; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="1"></rect><path d="M9 4V2h6v2"></path><path d="M9 13l2 2 4-4"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 22px;">Supervisión y gestión de proyectos</h3>
+          <p style="margin: 0; font-size: 16px; color: #B9C2BC;">Supervisión técnica de obras y consultoría de gestión en cada etapa.</p>
+        </article>
+        <article class="card reveal" style="background: #151917; border: 1px solid #252B28; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+          <div class="ico" style="width: 52px; height: 52px; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18"></path><path d="M5 18a7 7 0 0 1 14 0"></path><path d="M10 11V7h4v4"></path><path d="M3 21h18"></path></svg></div>
+          <h3 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 22px;">Materiales y maquinaria para minería</h3>
+          <p style="margin: 0; font-size: 16px; color: #B9C2BC;">Fierro, cemento, agregados, herramientas y equipos para operación minera.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="sec" style="background: #FFFFFF; color: #0D0F0E; scroll-margin-top: 76px;">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 12px; max-width: 680px;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.22em; color: #4A7A00;">PORTAFOLIO</span>
+        <h2 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.05; letter-spacing: -0.025em;">Proyectos realizados</h2>
+        <p style="margin: 0; color: #2B302D;">Obras ejecutadas por nuestro equipo en la región.</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot g-big reveal"><img loading="lazy" decoding="async" src="images/losa-deportiva.jpg" alt="Losa deportiva techada con césped sintético y graderías azul y blanco"><figcaption>Losa deportiva techada</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" decoding="async" src="images/campamento-modular.jpg" alt="Campamento de módulos prefabricados blanco y azul"><figcaption>Campamento modular</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" decoding="async" src="images/vivienda.jpg" alt="Vivienda de ladrillo en construcción"><figcaption>Vivienda</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" decoding="async" src="images/oficinas.jpg" alt="Implementación de oficina con tabiquería y falso techo"><figcaption>Oficinas</figcaption></figure>
+        <figure class="shot reveal"><img loading="lazy" decoding="async" src="images/estructura-metalica.jpg" alt="Cobertura metálica en arco sobre losa en nivelación"><figcaption>Estructura metálica</figcaption></figure>
+        <figure class="shot g-wide reveal"><img loading="lazy" decoding="async" src="images/losa-cerros.jpg" alt="Losa deportiva con cobertura metálica y vista a los cerros" style="object-position: center 30%;"><figcaption>Cobertura en arco</figcaption></figure>
+        <figure class="shot g-wide reveal"><img loading="lazy" decoding="async" src="images/cesped-sintetico.jpg" alt="Instalación de césped sintético bajo cobertura metálica"><figcaption>Instalación de césped sintético</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: #69AD00; color: #0D0F0E; position: relative; overflow: hidden; padding-block: clamp(56px, 7vw, 88px);">
+    <div aria-hidden="true" style="position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, rgba(13,15,14,0.06) 0 2px, transparent 2px 22px);"></div>
+    <div class="wrap reveal" style="position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px;">
+      <h2 style="margin: 0; max-width: 640px; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; font-size: clamp(30px, 3.6vw, 46px); line-height: 1.05; letter-spacing: -0.025em; text-wrap: balance;">Hagamos realidad tu próximo proyecto</h2>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+        <a class="btn btn-dark" href="https://wa.me/51984714605?text=Hola%20JAMY%20Corporaci%C3%B3n%2C%20quisiera%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        <a class="btn btn-line-dark" href="tel:+51984714605">Llamar ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="sec" style="background: #0D0F0E; scroll-margin-top: 76px;">
+    <div class="wrap" style="display: flex; flex-direction: column; gap: 40px;">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 12px;">
+        <span style="font-size: 13px; font-weight: 700; letter-spacing: 0.22em; color: #69AD00;">CONTACTO</span>
+        <h2 style="margin: 0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 900; font-size: clamp(32px, 3.8vw, 48px); line-height: 1.05; letter-spacing: -0.025em;">Conversemos sobre tu obra</h2>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px;">
+        <a class="card reveal" href="tel:+51984714605" style="background: #151917; border: 1px solid #252B28; padding: 26px; display: flex; align-items: center; gap: 18px; text-decoration: none; color: #FFFFFF;">
+          <span class="ico" style="width: 52px; height: 52px; flex-shrink: 0; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M11 18h2"></path></svg></span>
+          <span style="display: flex; flex-direction: column; min-width: 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #69AD00;">CELULAR</span><span style="font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 22px;">+51 984 714 605</span></span>
+        </a>
+        <a class="card reveal" href="mailto:jamycorporacion@gmail.com" style="background: #151917; border: 1px solid #252B28; padding: 26px; display: flex; align-items: center; gap: 18px; text-decoration: none; color: #FFFFFF;">
+          <span class="ico" style="width: 52px; height: 52px; flex-shrink: 0; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"></rect><path d="M3 7l9 6 9-6"></path></svg></span>
+          <span style="display: flex; flex-direction: column; min-width: 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #69AD00;">CORREO</span><span style="font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 800; font-size: 19px; overflow-wrap: anywhere;">jamycorporacion@gmail.com</span></span>
+        </a>
+        <div class="card reveal" style="background: #151917; border: 1px solid #252B28; padding: 26px; display: flex; align-items: center; gap: 18px;">
+          <span class="ico" style="width: 52px; height: 52px; flex-shrink: 0; background: #1F2622; color: #69AD00; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+          <span style="display: flex; flex-direction: column; min-width: 0;"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #69AD00;">DIRECCIÓN</span><span style="font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 700; font-size: 17px; line-height: 1.35;">C.P. San Luis Alta Nro. 01, Sancos – Lucanas – Ayacucho</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background: #080909; border-top: 1px solid #1F2422; padding-block: 40px 96px;">
+    <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;">
+      <div style="display: flex; flex-direction: column; gap: 10px;">
+        <img loading="lazy" decoding="async" src="images/logo-blanco.png" alt="JAMY Corporación" style="width: 180px; height: auto; display: block;">
+        <span style="font-size: 14px; color: #9AA39D;">Contratistas y Consultoría Generales JAMY Corporación S.A.C. · RUC 20613305743</span>
+      </div>
+      <nav aria-label="Pie de página" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 15px; font-weight: 600;">
+        <a href="#nosotros" style="color: #D3D9D5; text-decoration: none;">Nosotros</a>
+        <a href="#servicios" style="color: #D3D9D5; text-decoration: none;">Servicios</a>
+        <a href="#proyectos" style="color: #D3D9D5; text-decoration: none;">Proyectos</a>
+        <a href="#contacto" style="color: #D3D9D5; text-decoration: none;">Contacto</a>
+      </nav>
+    </div>
+    <div class="wrap" style="margin-top: 24px; font-size: 13px; color: #7E8781;">© 2026 JAMY Corporación S.A.C. Todos los derechos reservados.</div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/51984714605?text=Hola%20JAMY%20Corporaci%C3%B3n%2C%20quisiera%20una%20cotizaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+    <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#0D0F0E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"></path><path d="M9 9.2c.3 2.2 2.4 4.4 4.8 5 .6-.6 1-1.2 1.2-1.4l1.7.8c-.2 1-.9 1.9-2 2-3.3.2-7.1-3.5-6.9-6.9.1-1.1 1-1.8 2-2l.8 1.7c-.2.2-.8.6-1.6.8z"></path></svg>
+  </a>
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('menu-btn');
+  var menu = document.getElementById('mobile-menu');
+  if (!btn || !menu) return;
+  function setOpen(open) {
+    menu.hidden = !open;
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+  }
+  btn.addEventListener('click', function () { setOpen(menu.hidden); });
+  menu.querySelectorAll('[data-close-menu]').forEach(function (a) {
+    a.addEventListener('click', function () { setOpen(false); });
+  });
+})();
+</script>
+</body>
+</html>
